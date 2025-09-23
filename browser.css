@@ -17,8 +17,8 @@ header {
 	justify-content: space-between;
 	align-items: center;
 	height: 40px;
-	margin-bottom: 40px;
-	padding: 0 20px;
+	margin-bottom: 20px;
+	padding: 0 14px;
 	background: hsl(226, 11%, 37%);
 	border-radius: 10px;
 }
@@ -30,4 +30,31 @@ header {
 	padding: 4px 10px;
 	border-radius: 10px;
 	cursor: pointer;
+}
+
+.mainHlist {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 40px;
+}
+.mainHlistRight {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	width: 170px;
+}
+.mainHlist a {
+	text-decoration: none;
+	color: hsl(200, 60%, 99%);
+	font-size: 14px;
+	background-color: hsl(226, 11%, 37%);
+	padding: 2px 8px;
+	border-radius: 10px;
+	cursor: pointer;
+}
+.active-Link {
+	background: hsl(3, 77%, 44%) !important;
+	color: hsl(227, 75%, 14%) !important;
+	font-weight: 500 !important;
 }
