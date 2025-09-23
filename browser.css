@@ -15,14 +15,14 @@ header {
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
-	height: 40px;
+	height: 50px;
 	margin-bottom: 20px;
 	padding: 0 14px;
 	background: hsl(226, 11%, 37%);
 	border-radius: 10px;
 }
 .Hleft img {
-	width: 120px;
+	width: 170px;
 }
 .Hright {
 	background-color: hsl(225, 23%, 24%);
@@ -37,20 +37,23 @@ header {
 	align-items: center;
 	margin-bottom: 40px;
 }
+.mainHlist h2 {
+	font-size: 28px;
+}
 .mainHlistRight {
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
-	width: 170px;
+	width: 220px;
 }
 .mainHlist a {
 	text-decoration: none;
 	color: hsl(200, 60%, 99%);
-	font-size: 14px;
+	font-size: 17px;
 	background-color: hsl(225, 23%, 24%);
 	border: 1px solid hsl(226, 11%, 37%);
-	padding: 2px 8px;
-	border-radius: 10px;
+	padding: 2px 12px;
+	border-radius: 14px;
 	cursor: pointer;
 }
 .active-Link {
@@ -62,8 +65,9 @@ header {
 .main-card-container {
 	display: grid;
 	grid-template-columns: 1fr 1fr 1fr;
-	grid-template-rows: 150px 150px 150px 150px;
-	gap: 8px;
+	grid-template-rows: 170px 170px 170px 170px;
+	gap: 12px;
+	margin-bottom: 30px;
 }
 .card {
 	background-color: hsl(226, 25%, 17%);
@@ -79,16 +83,15 @@ header {
 	gap: 10px;
 }
 .card-header img {
-	width: 40px;
+	width: 60px;
 	align-self: flex-start;
 }
-.card-header .card-text h4 {
-	font-weight: 700;
-	margin-bottom: 4px;
+.card-header .card-text h3 {
+	margin-bottom: 8px;
 }
 .card-header .card-text p {
-	font-size: 12px;
-	opacity: 0.9;
+	font-size: 15px;
+	color: hsl(0, 0%, 78%);
 }
 .card-action {
 	display: flex;
@@ -97,7 +100,7 @@ header {
 }
 .card-action button {
 	color: hsl(200, 60%, 99%);
-	font-size: 12px;
+	font-size: 15px;
 	font-weight: 500;
 	padding: 4px 12px;
 	background-color: hsl(226, 25%, 17%);
@@ -142,4 +145,147 @@ header {
 }
 .switch input:checked + label::after {
 	transform: translateX(19px);
+}
+@media (max-width: 960px) {
+	body {
+		padding: 20px 40px;
+	}
+}
+@media (max-width: 853px) {
+	body {
+		padding: 20px 40px;
+	}
+	.main-card-container {
+		grid-template-columns: 1fr 1fr;
+		grid-template-rows: 180px 180px 180px 180px 180px 180px;
+	}
+	.card-header img {
+		width: 70px;
+	}
+	.card-header .card-text h3 {
+		font-size: 22px;
+	}
+	.card-header .card-text p {
+		font-size: 17px;
+	}
+}
+@media (max-width: 740px) {
+	.card-header .card-text p {
+		font-size: 15px;
+	}
+}
+@media (max-width: 660px) {
+	.mainHlist h2 {
+		font-size: 27px;
+	}
+	.card-header img {
+		width: 60px;
+	}
+	.card-header .card-text h3 {
+		font-size: 22px;
+	}
+}
+@media (max-width: 650px) {
+	body {
+		padding: 20px;
+	}
+	.main-card-container {
+		grid-template-rows: 190px 190px 190px 190px 190px 190px;
+	}
+}
+
+@media (max-width: 625px) {
+	body {
+		padding: 20px 60px;
+	}
+	.main-card-container {
+		grid-template-columns: 1fr;
+		grid-template-rows: 190px 190px 190px 190px 190px 190px 190px 190px 190px 190px 190px 190px;
+	}
+}
+@media (max-width: 590px) {
+	.mainHlist {
+		flex-direction: column;
+	}
+	.mainHlist h2 {
+		font-size: 35px;
+		margin-bottom: 15px;
+	}
+	.mainHlistRight {
+		width: 300px;
+	}
+	.mainHlistRight a {
+		padding: 6px 20px;
+	}
+}
+@media (max-width: 538px) {
+	body {
+		padding: 35px;
+	}
+	.card-header img {
+		width: 90px;
+	}
+	.card-header .card-text h3 {
+		font-size: 23px;
+	}
+	.card-header .card-text p {
+		font-size: 21px;
+	}
+	.card-action button {
+		font-size: 19px;
+	}
+}
+@media (max-width: 375px) {
+	body {
+		padding: 10px;
+	}
+	header {
+		height: 55px;
+	}
+	.Hleft img {
+		width: 170px;
+	}
+	.mainHlist h3 {
+		margin-bottom: 20px;
+		font-size: 35px;
+	}
+	.mainHlist {
+		flex-direction: column;
+		text-align: center;
+	}
+	.mainHlistRight {
+		width: 270px;
+	}
+	.mainHlistRight a {
+		font-size: 20px;
+		border-radius: 1;
+		padding: 3px 12px;
+	}
+	.main-card-container {
+		grid-template-columns: 1fr;
+		grid-template-rows: 170px 150px 150px 150px 150px 150px 150px 150px 150px 150px 150px 150px;
+	}
+	.card-header img {
+		width: 68px;
+	}
+	.card-header .card-text h4 {
+		font-size: 21px;
+		margin-bottom: 5px;
+	}
+	.card-header .card-text p {
+		font-size: 16px;
+	}
+	.card-action button {
+		padding: 5px 15px;
+		font-size: 15px;
+	}
+}
+@media (max-width: 320px) {
+	.mainHlist h3 {
+		margin-bottom: 10px;
+		font-size: 35;
+	}
+	.main-card-container {
+		grid-template-rows: 180px 180px 180px 180px 180px 180px 180px 180px 180px 180px 180px 180px;
+	}
 }
