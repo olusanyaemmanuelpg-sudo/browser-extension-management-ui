@@ -58,6 +58,30 @@ function renderAll() {
 			console.log(extension);
 		});
 	});
+	function themeMode() {
+		const lightImage = document.querySelector('.js-light-mode');
+
+		if (localStorage.getItem('theme') === 'light') {
+			document.body.classList.add('light-mode');
+			lightImage.src = 'images/icon-moon.svg';
+		} else {
+			document.body.classList.remove('light-mode');
+			lightImage.src = 'images/icon-sun.svg';
+		}
+
+		lightImage.addEventListener('click', () => {
+			document.body.classList.toggle('light-mode');
+
+			if (document.body.classList.contains('light-mode')) {
+				lightImage.src = 'images/icon-moon.svg';
+				localStorage.setItem('theme', 'light');
+			} else {
+				lightImage.src = 'images/icon-sun.svg';
+				localStorage.setItem('theme', 'dark');
+			}
+		});
+	}
+	themeMode();
 	function clicked(paramLink) {
 		const mainLink = document.querySelectorAll(paramLink);
 		const mainLinkAction = mainLink.forEach((link) => {
