@@ -20,7 +20,7 @@ function renderAll() {
 						</div>
 					</div>
 					<div class="card-action">
-						<button class="js-action-a" data-product-id="${product.id}">Remove</button>
+						<button class="js-action-a" data-product-id="${product.id}">Soon →</button>
 						<div class="switch" >
 							<input 
 								type="checkbox" 

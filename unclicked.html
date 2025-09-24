@@ -1,0 +1,41 @@
+<!-- @format -->
+
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="icon" href="images/favicon-32x32.png" type="image/x-icon" />
+		<!-- css link -->
+		<link rel="stylesheet" href="browser.css" />
+		<!-- google font -->
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+			rel="stylesheet" />
+		<title>Browser Extention</title>
+	</head>
+	<body>
+		<header>
+			<div class="Hleft">
+				<img src="images/logo.svg" alt="Extention icon" />
+			</div>
+			<div class="Hright">
+				<img src="images/icon-sun.svg" alt="sun icon" />
+			</div>
+		</header>
+		<main>
+			<div class="mainHlist">
+				<div><h2>Extensions List</h2></div>
+				<div class="mainHlistRight">
+					<a href="index.html" class="js-main-a">All</a>
+					<a href="clicked.html" class="js-main-a">Active</a>
+					<a href="unclicked.html" class="active-Link js-main-a">Inactive</a>
+				</div>
+			</div>
+			<div class="main-card-container js-main-container"></div>
+		</main>
+		<script type="module" src="javascript-file/unclicked.js"></script>
+	</body>
+</html>
